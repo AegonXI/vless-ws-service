@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Minimal VLESS over WebSocket service (TCP only)","engines":{"node":">=18"},"main":"index.js","name":"vless-ws-service","private":true,"scripts":{"start":"node index.js","test":"node test/local-test.js"},"version":"1.0.0"}
